@@ -1,0 +1,619 @@
+{
+  "artifacts": [
+    {
+      "architecture": null,
+      "digest": {
+        "sha256": "7de05faa9330f68c56b56f6d1993e5efa402e62c8fe2c502fd20c910fea0fefd"
+      },
+      "format": "zip"
+    }
+  ],
+  "captures": [],
+  "environments": [],
+  "providers": [
+    {
+      "id": "rea-artifact-graph",
+      "name": "REA safe artifact graph provider",
+      "version": "1"
+    }
+  ],
+  "records": [
+    {
+      "analysis_profile": null,
+      "authority": "shipped-artifact",
+      "confidence": "observed",
+      "environment": null,
+      "evidence_id": "ev_7a23c2bbcb8388220c1cb5427acf716718f5440b08f7b74ac70b75b288f191a1",
+      "evidence_links": [
+        "ev_ab2b68afdeb3aaadcbc19f5d436c4b1d612b1f23384f74b1bd6d038dd7d048e3"
+      ],
+      "limitations": [
+        "Inspection derives bounded static hypotheses and next probes; it does not execute the artifact or claim format-specific semantics.",
+        "ZIP inventory lists central-directory entries only. Bytes after the central directory, including an APK Signing Block or a ZIP comment, are not occurrences."
+      ],
+      "locations": [],
+      "normalized_result": {
+        "contradictions": [],
+        "coverage": {
+          "hypotheses_omitted": 0,
+          "hypotheses_retained": 0,
+          "next_probes_omitted": 0,
+          "next_probes_retained": 0,
+          "observations_omitted": 0,
+          "observations_retained": 1,
+          "status": "complete-within-substeps",
+          "substeps_completed": 1,
+          "unexplored_branches_omitted": 0,
+          "unexplored_branches_retained": 0
+        },
+        "evidence_links": [
+          "ev_ab2b68afdeb3aaadcbc19f5d436c4b1d612b1f23384f74b1bd6d038dd7d048e3"
+        ],
+        "hypotheses": [],
+        "inspection_id": "ai_04aa08163894edcef341c096cb5ab4d3a7d353814c4799964b54e14e7c836ac9",
+        "limitations": [
+          "Inspection derives bounded static hypotheses and next probes; it does not execute the artifact or claim format-specific semantics.",
+          "ZIP inventory lists central-directory entries only. Bytes after the central directory, including an APK Signing Block or a ZIP comment, are not occurrences."
+        ],
+        "next_probes": [],
+        "observations": [
+          {
+            "evidence_id": "ev_ab2b68afdeb3aaadcbc19f5d436c4b1d612b1f23384f74b1bd6d038dd7d048e3",
+            "kind": "root-manifest",
+            "observation_id": "aio_ebc1f3c6644ff7c58a7bf7e930375e11666feb319d94a22b0bafc6209ed7e842",
+            "subject": "art_4442bac7e31c634dfd53cd8fe6cff9a40ee7af37c96e252d472d361742900140",
+            "value": {
+              "edge_count": 5,
+              "graph_sha256": "3059fdd0a8ae1c76ec46a28eb4b0b0e18a259be2ce7afd7bb769265b9059904e",
+              "manifest_id": "agm_7339d01b55c12aadf39e0fc2aec3fd79ad5b1b5543b80165dda43fd432d80657",
+              "node_count": 6,
+              "occurrence_count": 6,
+              "root_artifact_id": "art_4442bac7e31c634dfd53cd8fe6cff9a40ee7af37c96e252d472d361742900140",
+              "root_format": "zip",
+              "root_sha256": "7de05faa9330f68c56b56f6d1993e5efa402e62c8fe2c502fd20c910fea0fefd"
+            }
+          }
+        ],
+        "subject": {
+          "manifest_id": "agm_7339d01b55c12aadf39e0fc2aec3fd79ad5b1b5543b80165dda43fd432d80657",
+          "root_artifact_id": "art_4442bac7e31c634dfd53cd8fe6cff9a40ee7af37c96e252d472d361742900140",
+          "root_format": "zip",
+          "root_sha256": "7de05faa9330f68c56b56f6d1993e5efa402e62c8fe2c502fd20c910fea0fefd"
+        },
+        "substeps": [
+          {
+            "evidence": {
+              "analysis_profile": null,
+              "authority": "shipped-artifact",
+              "confidence": "observed",
+              "environment": null,
+              "evidence_id": "ev_ab2b68afdeb3aaadcbc19f5d436c4b1d612b1f23384f74b1bd6d038dd7d048e3",
+              "evidence_links": [],
+              "limitations": [
+                "ZIP inventory lists central-directory entries only. Bytes after the central directory, including an APK Signing Block or a ZIP comment, are not occurrences."
+              ],
+              "locations": [],
+              "normalized_result": {
+                "edges": [
+                  {
+                    "edge_id": "edge_b914f6b4c4d29dd797e2cf9bf07b4eeceebffefb6c452ed7d893d3a9fe657f3a",
+                    "occurrence_id": "occ_5ff2abaab83a18fc5266a2c2c7bb075171c267df51f7d041ac087ab7f6972d19",
+                    "ordinal": 0,
+                    "parent_artifact_id": "art_4442bac7e31c634dfd53cd8fe6cff9a40ee7af37c96e252d472d361742900140",
+                    "producer": null,
+                    "relation": "contains"
+                  },
+                  {
+                    "edge_id": "edge_c83d2abf065b0c544c56f01d02b78e7ecf6ec2de47ec934521ba1d9885d05aa3",
+                    "occurrence_id": "occ_c3266d6855e5d10857ac2e30ea569aecd25832620abcc0318a7c54e194da889c",
+                    "ordinal": 1,
+                    "parent_artifact_id": "art_4442bac7e31c634dfd53cd8fe6cff9a40ee7af37c96e252d472d361742900140",
+                    "producer": null,
+                    "relation": "contains"
+                  },
+                  {
+                    "edge_id": "edge_f0dd146e309a67a92d9ddc4628df0215fa74497bc0fe15640f5c82d1a77cfece",
+                    "occurrence_id": "occ_ab48409f8126fe5804f7ec4ed76bfe145106c1cb42d50781865c40a5c12408d3",
+                    "ordinal": 2,
+                    "parent_artifact_id": "art_4442bac7e31c634dfd53cd8fe6cff9a40ee7af37c96e252d472d361742900140",
+                    "producer": null,
+                    "relation": "contains"
+                  },
+                  {
+                    "edge_id": "edge_fa8837ef9f7fe60be8c4123f9f493056d0a0205b6fe6b94880eacee52dc43777",
+                    "occurrence_id": "occ_2abc661e0d9b271d1aead100f281f569e41ddc9e0cab6efdc9c9da9addaf3f1a",
+                    "ordinal": 3,
+                    "parent_artifact_id": "art_4442bac7e31c634dfd53cd8fe6cff9a40ee7af37c96e252d472d361742900140",
+                    "producer": null,
+                    "relation": "contains"
+                  },
+                  {
+                    "edge_id": "edge_fda208631ec225d20d15b964975a83bfc3c019e52823d33be29c74f9c34decc9",
+                    "occurrence_id": "occ_05556b57e08370b5ff3565d951225f0aae8f416e6e8954fd17c10905c5d44f12",
+                    "ordinal": 4,
+                    "parent_artifact_id": "art_4442bac7e31c634dfd53cd8fe6cff9a40ee7af37c96e252d472d361742900140",
+                    "producer": null,
+                    "relation": "contains"
+                  }
+                ],
+                "integrity_contradictions": [],
+                "limitations": [
+                  "ZIP inventory lists central-directory entries only. Bytes after the central directory, including an APK Signing Block or a ZIP comment, are not occurrences."
+                ],
+                "manifest": {
+                  "edge_count": 5,
+                  "graph_sha256": "3059fdd0a8ae1c76ec46a28eb4b0b0e18a259be2ce7afd7bb769265b9059904e",
+                  "manifest_id": "agm_7339d01b55c12aadf39e0fc2aec3fd79ad5b1b5543b80165dda43fd432d80657",
+                  "node_count": 6,
+                  "occurrence_count": 6,
+                  "root_artifact_id": "art_4442bac7e31c634dfd53cd8fe6cff9a40ee7af37c96e252d472d361742900140",
+                  "root_format": "zip",
+                  "root_sha256": "7de05faa9330f68c56b56f6d1993e5efa402e62c8fe2c502fd20c910fea0fefd"
+                },
+                "nodes": [
+                  {
+                    "architecture": null,
+                    "artifact_id": "art_0e1f3e227c544154ae68cafa77546eae309a2a56c1a0c679f9240421a2b4fe53",
+                    "content_state": "embedded",
+                    "format": "mach-o-universal",
+                    "limitations": [],
+                    "media_type": null,
+                    "sha256": "d10a52bf492be44182c07ff98abb9b44abebf0169f0291a2e71de25a2aa75829",
+                    "size": 3732
+                  },
+                  {
+                    "architecture": null,
+                    "artifact_id": "art_4442bac7e31c634dfd53cd8fe6cff9a40ee7af37c96e252d472d361742900140",
+                    "content_state": "materialized",
+                    "format": "zip",
+                    "limitations": [],
+                    "media_type": null,
+                    "sha256": "7de05faa9330f68c56b56f6d1993e5efa402e62c8fe2c502fd20c910fea0fefd",
+                    "size": 5153
+                  },
+                  {
+                    "architecture": null,
+                    "artifact_id": "art_50ca5d42ae86185d2e5fbe00f05276e07c7f3cc198c0015f6c7b9e51c84f847c",
+                    "content_state": "embedded",
+                    "format": "file",
+                    "limitations": [],
+                    "media_type": null,
+                    "sha256": "2b0f3e5bdc835bbb1c943f557a385f55751bac6412abf8220100e8d92a869a26",
+                    "size": 167
+                  },
+                  {
+                    "architecture": null,
+                    "artifact_id": "art_5806fc32468072f558e6e56d9b3189c7bfed2d1244ef3b5204677c5fe205928a",
+                    "content_state": "embedded",
+                    "format": "file",
+                    "limitations": [],
+                    "media_type": null,
+                    "sha256": "1b54ee9f8b6689e6c6fcdbac4c5ac580b8f7bea18596a24cdd4fedf68342d88c",
+                    "size": 1109
+                  },
+                  {
+                    "architecture": null,
+                    "artifact_id": "art_619230da3e811870943570a03cb8fabea69960e9930ad1b7961c6071ffa27946",
+                    "content_state": "embedded",
+                    "format": "mach-o-universal",
+                    "limitations": [],
+                    "media_type": null,
+                    "sha256": "df586f14a53ab37f8e096be2fcd554e46dda3b814ba6d89d92ffa019e2d8af18",
+                    "size": 2716
+                  },
+                  {
+                    "architecture": null,
+                    "artifact_id": "art_e204a5861daff9544b1218b31f8005d005d339185a62cd5ac685bfdc1ee301f2",
+                    "content_state": "embedded",
+                    "format": "file",
+                    "limitations": [],
+                    "media_type": null,
+                    "sha256": "276c9dffec429d512a93747ba034e95ed9e47ae9b4fa8da069efd80cd20040d7",
+                    "size": 79
+                  }
+                ],
+                "occurrences": [
+                  {
+                    "artifact_format": "zip",
+                    "artifact_id": "art_4442bac7e31c634dfd53cd8fe6cff9a40ee7af37c96e252d472d361742900140",
+                    "artifact_kind": "container",
+                    "compressed_size": null,
+                    "declared_size": 5153,
+                    "encrypted": false,
+                    "entry_kind": "file",
+                    "executable": false,
+                    "hash_status": "verified",
+                    "limitations": [],
+                    "logical_path": ".",
+                    "occurrence_id": "occ_85dcff387d45d52f46bcc0b9a6a8676c1b5941475ce592c81f1e5303323c9289",
+                    "parent_occurrence_id": null,
+                    "source_location": null
+                  },
+                  {
+                    "artifact_format": "file",
+                    "artifact_id": "art_50ca5d42ae86185d2e5fbe00f05276e07c7f3cc198c0015f6c7b9e51c84f847c",
+                    "artifact_kind": "resource",
+                    "compressed_size": 150,
+                    "declared_size": 167,
+                    "encrypted": false,
+                    "entry_kind": "file",
+                    "executable": false,
+                    "hash_status": "verified",
+                    "limitations": [],
+                    "logical_path": "BOOT-INF/classes/application.properties",
+                    "occurrence_id": "occ_ab48409f8126fe5804f7ec4ed76bfe145106c1cb42d50781865c40a5c12408d3",
+                    "parent_occurrence_id": "occ_85dcff387d45d52f46bcc0b9a6a8676c1b5941475ce592c81f1e5303323c9289",
+                    "source_location": null
+                  },
+                  {
+                    "artifact_format": "mach-o-universal",
+                    "artifact_id": "art_619230da3e811870943570a03cb8fabea69960e9930ad1b7961c6071ffa27946",
+                    "artifact_kind": "executable",
+                    "compressed_size": 1448,
+                    "declared_size": 2716,
+                    "encrypted": false,
+                    "entry_kind": "file",
+                    "executable": false,
+                    "hash_status": "verified",
+                    "limitations": [],
+                    "logical_path": "BOOT-INF/classes/io/nebulagrid/telemetry/LedgerApp.class",
+                    "occurrence_id": "occ_2abc661e0d9b271d1aead100f281f569e41ddc9e0cab6efdc9c9da9addaf3f1a",
+                    "parent_occurrence_id": "occ_85dcff387d45d52f46bcc0b9a6a8676c1b5941475ce592c81f1e5303323c9289",
+                    "source_location": null
+                  },
+                  {
+                    "artifact_format": "mach-o-universal",
+                    "artifact_id": "art_0e1f3e227c544154ae68cafa77546eae309a2a56c1a0c679f9240421a2b4fe53",
+                    "artifact_kind": "executable",
+                    "compressed_size": 2024,
+                    "declared_size": 3732,
+                    "encrypted": false,
+                    "entry_kind": "file",
+                    "executable": false,
+                    "hash_status": "verified",
+                    "limitations": [],
+                    "logical_path": "BOOT-INF/classes/io/nebulagrid/telemetry/TelemetryAuditSimulator.class",
+                    "occurrence_id": "occ_05556b57e08370b5ff3565d951225f0aae8f416e6e8954fd17c10905c5d44f12",
+                    "parent_occurrence_id": "occ_85dcff387d45d52f46bcc0b9a6a8676c1b5941475ce592c81f1e5303323c9289",
+                    "source_location": null
+                  },
+                  {
+                    "artifact_format": "file",
+                    "artifact_id": "art_e204a5861daff9544b1218b31f8005d005d339185a62cd5ac685bfdc1ee301f2",
+                    "artifact_kind": "resource",
+                    "compressed_size": 75,
+                    "declared_size": 79,
+                    "encrypted": false,
+                    "entry_kind": "file",
+                    "executable": false,
+                    "hash_status": "verified",
+                    "limitations": [],
+                    "logical_path": "META-INF/maven/io.nebulagrid.telemetry/solarflare-ledger-svc/pom.properties",
+                    "occurrence_id": "occ_c3266d6855e5d10857ac2e30ea569aecd25832620abcc0318a7c54e194da889c",
+                    "parent_occurrence_id": "occ_85dcff387d45d52f46bcc0b9a6a8676c1b5941475ce592c81f1e5303323c9289",
+                    "source_location": null
+                  },
+                  {
+                    "artifact_format": "file",
+                    "artifact_id": "art_5806fc32468072f558e6e56d9b3189c7bfed2d1244ef3b5204677c5fe205928a",
+                    "artifact_kind": "resource",
+                    "compressed_size": 438,
+                    "declared_size": 1109,
+                    "encrypted": false,
+                    "entry_kind": "file",
+                    "executable": false,
+                    "hash_status": "verified",
+                    "limitations": [],
+                    "logical_path": "META-INF/maven/io.nebulagrid.telemetry/solarflare-ledger-svc/pom.xml",
+                    "occurrence_id": "occ_5ff2abaab83a18fc5266a2c2c7bb075171c267df51f7d041ac087ab7f6972d19",
+                    "parent_occurrence_id": "occ_85dcff387d45d52f46bcc0b9a6a8676c1b5941475ce592c81f1e5303323c9289",
+                    "source_location": null
+                  }
+                ],
+                "provenance": []
+              },
+              "operation": "inventory_artifact",
+              "parameters": {
+                "integrity_policy": "fail"
+              },
+              "predicate_type": "rea.analysis",
+              "provider": {
+                "id": "rea-artifact-graph",
+                "name": "REA safe artifact graph provider",
+                "version": "1"
+              },
+              "raw_result": null,
+              "subject": {
+                "architecture": null,
+                "digest": {
+                  "sha256": "7de05faa9330f68c56b56f6d1993e5efa402e62c8fe2c502fd20c910fea0fefd"
+                },
+                "format": "zip",
+                "local_path": "/home/unamed/workspace/sherlock-htb/Frosted/remake-nebula/solarflare-ledger-svc.zip",
+                "name": "solarflare-ledger-svc.zip"
+              }
+            },
+            "evidence_id": "ev_ab2b68afdeb3aaadcbc19f5d436c4b1d612b1f23384f74b1bd6d038dd7d048e3",
+            "operation": "inventory_artifact",
+            "status": "completed",
+            "substep_id": "ais_2dc00a30cae6093be23ca85aa5508cd76328ca2d960e78d9b2fb447dcc82e006"
+          }
+        ],
+        "unexplored_branches": []
+      },
+      "operation": "inspect_artifact",
+      "parameters": {
+        "integrity_policy": "fail"
+      },
+      "predicate_type": "rea.analysis",
+      "provider": {
+        "id": "rea-artifact-graph",
+        "name": "REA safe artifact graph provider",
+        "version": "1"
+      },
+      "raw_result": null,
+      "subject": {
+        "architecture": null,
+        "digest": {
+          "sha256": "7de05faa9330f68c56b56f6d1993e5efa402e62c8fe2c502fd20c910fea0fefd"
+        },
+        "format": "zip",
+        "local_path": "/workspace/remake-nebula/solarflare-ledger-svc.zip",
+        "name": "solarflare-ledger-svc.zip"
+      }
+    },
+    {
+      "analysis_profile": null,
+      "authority": "shipped-artifact",
+      "confidence": "observed",
+      "environment": null,
+      "evidence_id": "ev_ab2b68afdeb3aaadcbc19f5d436c4b1d612b1f23384f74b1bd6d038dd7d048e3",
+      "evidence_links": [],
+      "limitations": [
+        "ZIP inventory lists central-directory entries only. Bytes after the central directory, including an APK Signing Block or a ZIP comment, are not occurrences."
+      ],
+      "locations": [],
+      "normalized_result": {
+        "edges": [
+          {
+            "edge_id": "edge_b914f6b4c4d29dd797e2cf9bf07b4eeceebffefb6c452ed7d893d3a9fe657f3a",
+            "occurrence_id": "occ_5ff2abaab83a18fc5266a2c2c7bb075171c267df51f7d041ac087ab7f6972d19",
+            "ordinal": 0,
+            "parent_artifact_id": "art_4442bac7e31c634dfd53cd8fe6cff9a40ee7af37c96e252d472d361742900140",
+            "producer": null,
+            "relation": "contains"
+          },
+          {
+            "edge_id": "edge_c83d2abf065b0c544c56f01d02b78e7ecf6ec2de47ec934521ba1d9885d05aa3",
+            "occurrence_id": "occ_c3266d6855e5d10857ac2e30ea569aecd25832620abcc0318a7c54e194da889c",
+            "ordinal": 1,
+            "parent_artifact_id": "art_4442bac7e31c634dfd53cd8fe6cff9a40ee7af37c96e252d472d361742900140",
+            "producer": null,
+            "relation": "contains"
+          },
+          {
+            "edge_id": "edge_f0dd146e309a67a92d9ddc4628df0215fa74497bc0fe15640f5c82d1a77cfece",
+            "occurrence_id": "occ_ab48409f8126fe5804f7ec4ed76bfe145106c1cb42d50781865c40a5c12408d3",
+            "ordinal": 2,
+            "parent_artifact_id": "art_4442bac7e31c634dfd53cd8fe6cff9a40ee7af37c96e252d472d361742900140",
+            "producer": null,
+            "relation": "contains"
+          },
+          {
+            "edge_id": "edge_fa8837ef9f7fe60be8c4123f9f493056d0a0205b6fe6b94880eacee52dc43777",
+            "occurrence_id": "occ_2abc661e0d9b271d1aead100f281f569e41ddc9e0cab6efdc9c9da9addaf3f1a",
+            "ordinal": 3,
+            "parent_artifact_id": "art_4442bac7e31c634dfd53cd8fe6cff9a40ee7af37c96e252d472d361742900140",
+            "producer": null,
+            "relation": "contains"
+          },
+          {
+            "edge_id": "edge_fda208631ec225d20d15b964975a83bfc3c019e52823d33be29c74f9c34decc9",
+            "occurrence_id": "occ_05556b57e08370b5ff3565d951225f0aae8f416e6e8954fd17c10905c5d44f12",
+            "ordinal": 4,
+            "parent_artifact_id": "art_4442bac7e31c634dfd53cd8fe6cff9a40ee7af37c96e252d472d361742900140",
+            "producer": null,
+            "relation": "contains"
+          }
+        ],
+        "integrity_contradictions": [],
+        "limitations": [
+          "ZIP inventory lists central-directory entries only. Bytes after the central directory, including an APK Signing Block or a ZIP comment, are not occurrences."
+        ],
+        "manifest": {
+          "edge_count": 5,
+          "graph_sha256": "3059fdd0a8ae1c76ec46a28eb4b0b0e18a259be2ce7afd7bb769265b9059904e",
+          "manifest_id": "agm_7339d01b55c12aadf39e0fc2aec3fd79ad5b1b5543b80165dda43fd432d80657",
+          "node_count": 6,
+          "occurrence_count": 6,
+          "root_artifact_id": "art_4442bac7e31c634dfd53cd8fe6cff9a40ee7af37c96e252d472d361742900140",
+          "root_format": "zip",
+          "root_sha256": "7de05faa9330f68c56b56f6d1993e5efa402e62c8fe2c502fd20c910fea0fefd"
+        },
+        "nodes": [
+          {
+            "architecture": null,
+            "artifact_id": "art_0e1f3e227c544154ae68cafa77546eae309a2a56c1a0c679f9240421a2b4fe53",
+            "content_state": "embedded",
+            "format": "mach-o-universal",
+            "limitations": [],
+            "media_type": null,
+            "sha256": "d10a52bf492be44182c07ff98abb9b44abebf0169f0291a2e71de25a2aa75829",
+            "size": 3732
+          },
+          {
+            "architecture": null,
+            "artifact_id": "art_4442bac7e31c634dfd53cd8fe6cff9a40ee7af37c96e252d472d361742900140",
+            "content_state": "materialized",
+            "format": "zip",
+            "limitations": [],
+            "media_type": null,
+            "sha256": "7de05faa9330f68c56b56f6d1993e5efa402e62c8fe2c502fd20c910fea0fefd",
+            "size": 5153
+          },
+          {
+            "architecture": null,
+            "artifact_id": "art_50ca5d42ae86185d2e5fbe00f05276e07c7f3cc198c0015f6c7b9e51c84f847c",
+            "content_state": "embedded",
+            "format": "file",
+            "limitations": [],
+            "media_type": null,
+            "sha256": "2b0f3e5bdc835bbb1c943f557a385f55751bac6412abf8220100e8d92a869a26",
+            "size": 167
+          },
+          {
+            "architecture": null,
+            "artifact_id": "art_5806fc32468072f558e6e56d9b3189c7bfed2d1244ef3b5204677c5fe205928a",
+            "content_state": "embedded",
+            "format": "file",
+            "limitations": [],
+            "media_type": null,
+            "sha256": "1b54ee9f8b6689e6c6fcdbac4c5ac580b8f7bea18596a24cdd4fedf68342d88c",
+            "size": 1109
+          },
+          {
+            "architecture": null,
+            "artifact_id": "art_619230da3e811870943570a03cb8fabea69960e9930ad1b7961c6071ffa27946",
+            "content_state": "embedded",
+            "format": "mach-o-universal",
+            "limitations": [],
+            "media_type": null,
+            "sha256": "df586f14a53ab37f8e096be2fcd554e46dda3b814ba6d89d92ffa019e2d8af18",
+            "size": 2716
+          },
+          {
+            "architecture": null,
+            "artifact_id": "art_e204a5861daff9544b1218b31f8005d005d339185a62cd5ac685bfdc1ee301f2",
+            "content_state": "embedded",
+            "format": "file",
+            "limitations": [],
+            "media_type": null,
+            "sha256": "276c9dffec429d512a93747ba034e95ed9e47ae9b4fa8da069efd80cd20040d7",
+            "size": 79
+          }
+        ],
+        "occurrences": [
+          {
+            "artifact_format": "zip",
+            "artifact_id": "art_4442bac7e31c634dfd53cd8fe6cff9a40ee7af37c96e252d472d361742900140",
+            "artifact_kind": "container",
+            "compressed_size": null,
+            "declared_size": 5153,
+            "encrypted": false,
+            "entry_kind": "file",
+            "executable": false,
+            "hash_status": "verified",
+            "limitations": [],
+            "logical_path": ".",
+            "occurrence_id": "occ_85dcff387d45d52f46bcc0b9a6a8676c1b5941475ce592c81f1e5303323c9289",
+            "parent_occurrence_id": null,
+            "source_location": null
+          },
+          {
+            "artifact_format": "file",
+            "artifact_id": "art_50ca5d42ae86185d2e5fbe00f05276e07c7f3cc198c0015f6c7b9e51c84f847c",
+            "artifact_kind": "resource",
+            "compressed_size": 150,
+            "declared_size": 167,
+            "encrypted": false,
+            "entry_kind": "file",
+            "executable": false,
+            "hash_status": "verified",
+            "limitations": [],
+            "logical_path": "BOOT-INF/classes/application.properties",
+            "occurrence_id": "occ_ab48409f8126fe5804f7ec4ed76bfe145106c1cb42d50781865c40a5c12408d3",
+            "parent_occurrence_id": "occ_85dcff387d45d52f46bcc0b9a6a8676c1b5941475ce592c81f1e5303323c9289",
+            "source_location": null
+          },
+          {
+            "artifact_format": "mach-o-universal",
+            "artifact_id": "art_619230da3e811870943570a03cb8fabea69960e9930ad1b7961c6071ffa27946",
+            "artifact_kind": "executable",
+            "compressed_size": 1448,
+            "declared_size": 2716,
+            "encrypted": false,
+            "entry_kind": "file",
+            "executable": false,
+            "hash_status": "verified",
+            "limitations": [],
+            "logical_path": "BOOT-INF/classes/io/nebulagrid/telemetry/LedgerApp.class",
+            "occurrence_id": "occ_2abc661e0d9b271d1aead100f281f569e41ddc9e0cab6efdc9c9da9addaf3f1a",
+            "parent_occurrence_id": "occ_85dcff387d45d52f46bcc0b9a6a8676c1b5941475ce592c81f1e5303323c9289",
+            "source_location": null
+          },
+          {
+            "artifact_format": "mach-o-universal",
+            "artifact_id": "art_0e1f3e227c544154ae68cafa77546eae309a2a56c1a0c679f9240421a2b4fe53",
+            "artifact_kind": "executable",
+            "compressed_size": 2024,
+            "declared_size": 3732,
+            "encrypted": false,
+            "entry_kind": "file",
+            "executable": false,
+            "hash_status": "verified",
+            "limitations": [],
+            "logical_path": "BOOT-INF/classes/io/nebulagrid/telemetry/TelemetryAuditSimulator.class",
+            "occurrence_id": "occ_05556b57e08370b5ff3565d951225f0aae8f416e6e8954fd17c10905c5d44f12",
+            "parent_occurrence_id": "occ_85dcff387d45d52f46bcc0b9a6a8676c1b5941475ce592c81f1e5303323c9289",
+            "source_location": null
+          },
+          {
+            "artifact_format": "file",
+            "artifact_id": "art_e204a5861daff9544b1218b31f8005d005d339185a62cd5ac685bfdc1ee301f2",
+            "artifact_kind": "resource",
+            "compressed_size": 75,
+            "declared_size": 79,
+            "encrypted": false,
+            "entry_kind": "file",
+            "executable": false,
+            "hash_status": "verified",
+            "limitations": [],
+            "logical_path": "META-INF/maven/io.nebulagrid.telemetry/solarflare-ledger-svc/pom.properties",
+            "occurrence_id": "occ_c3266d6855e5d10857ac2e30ea569aecd25832620abcc0318a7c54e194da889c",
+            "parent_occurrence_id": "occ_85dcff387d45d52f46bcc0b9a6a8676c1b5941475ce592c81f1e5303323c9289",
+            "source_location": null
+          },
+          {
+            "artifact_format": "file",
+            "artifact_id": "art_5806fc32468072f558e6e56d9b3189c7bfed2d1244ef3b5204677c5fe205928a",
+            "artifact_kind": "resource",
+            "compressed_size": 438,
+            "declared_size": 1109,
+            "encrypted": false,
+            "entry_kind": "file",
+            "executable": false,
+            "hash_status": "verified",
+            "limitations": [],
+            "logical_path": "META-INF/maven/io.nebulagrid.telemetry/solarflare-ledger-svc/pom.xml",
+            "occurrence_id": "occ_5ff2abaab83a18fc5266a2c2c7bb075171c267df51f7d041ac087ab7f6972d19",
+            "parent_occurrence_id": "occ_85dcff387d45d52f46bcc0b9a6a8676c1b5941475ce592c81f1e5303323c9289",
+            "source_location": null
+          }
+        ],
+        "provenance": []
+      },
+      "operation": "inventory_artifact",
+      "parameters": {
+        "integrity_policy": "fail"
+      },
+      "predicate_type": "rea.analysis",
+      "provider": {
+        "id": "rea-artifact-graph",
+        "name": "REA safe artifact graph provider",
+        "version": "1"
+      },
+      "raw_result": null,
+      "subject": {
+        "architecture": null,
+        "digest": {
+          "sha256": "7de05faa9330f68c56b56f6d1993e5efa402e62c8fe2c502fd20c910fea0fefd"
+        },
+        "format": "zip",
+        "local_path": "/workspace/remake-nebula/solarflare-ledger-svc.zip",
+        "name": "solarflare-ledger-svc.zip"
+      }
+    }
+  ],
+  "scenarios": [],
+  "unknowns": []
+}
