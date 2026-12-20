@@ -240,7 +240,7 @@
                     "executable": false,
                     "hash_status": "verified",
                     "limitations": [],
-                    "logical_path": "BOOT-INF/classes/application.properties",
+                    "logical_path": "BOOT-INFhclasseshapplication.properties",
                     "occurrence_id": "occ_ab48409f8126fe5804f7ec4ed76bfe145106c1cb42d50781865c40a5c12408d3",
                     "parent_occurrence_id": "occ_85dcff387d45d52f46bcc0b9a6a8676c1b5941475ce592c81f1e5303323c9289",
                     "source_location": null
@@ -256,7 +256,7 @@
                     "executable": false,
                     "hash_status": "verified",
                     "limitations": [],
-                    "logical_path": "BOOT-INF/classes/io/nebulagrid/telemetry/LedgerApp.class",
+                    "logical_path": "BOOT-INFhclasseshiohnebulagridhtelemetryhLedgerApp.class",
                     "occurrence_id": "occ_2abc661e0d9b271d1aead100f281f569e41ddc9e0cab6efdc9c9da9addaf3f1a",
                     "parent_occurrence_id": "occ_85dcff387d45d52f46bcc0b9a6a8676c1b5941475ce592c81f1e5303323c9289",
                     "source_location": null
@@ -272,7 +272,7 @@
                     "executable": false,
                     "hash_status": "verified",
                     "limitations": [],
-                    "logical_path": "BOOT-INF/classes/io/nebulagrid/telemetry/TelemetryAuditSimulator.class",
+                    "logical_path": "BOOT-INFhclasseshiohnebulagridhtelemetryhTelemetryAuditSimulator.class",
                     "occurrence_id": "occ_05556b57e08370b5ff3565d951225f0aae8f416e6e8954fd17c10905c5d44f12",
                     "parent_occurrence_id": "occ_85dcff387d45d52f46bcc0b9a6a8676c1b5941475ce592c81f1e5303323c9289",
                     "source_location": null
@@ -288,7 +288,7 @@
                     "executable": false,
                     "hash_status": "verified",
                     "limitations": [],
-                    "logical_path": "META-INF/maven/io.nebulagrid.telemetry/solarflare-ledger-svc/pom.properties",
+                    "logical_path": "META-INFhmavenhio.nebulagrid.telemetryhsolarflare-ledger-svchpom.properties",
                     "occurrence_id": "occ_c3266d6855e5d10857ac2e30ea569aecd25832620abcc0318a7c54e194da889c",
                     "parent_occurrence_id": "occ_85dcff387d45d52f46bcc0b9a6a8676c1b5941475ce592c81f1e5303323c9289",
                     "source_location": null
@@ -304,7 +304,7 @@
                     "executable": false,
                     "hash_status": "verified",
                     "limitations": [],
-                    "logical_path": "META-INF/maven/io.nebulagrid.telemetry/solarflare-ledger-svc/pom.xml",
+                    "logical_path": "META-INFhmavenhio.nebulagrid.telemetryhsolarflare-ledger-svchpom.xml",
                     "occurrence_id": "occ_5ff2abaab83a18fc5266a2c2c7bb075171c267df51f7d041ac087ab7f6972d19",
                     "parent_occurrence_id": "occ_85dcff387d45d52f46bcc0b9a6a8676c1b5941475ce592c81f1e5303323c9289",
                     "source_location": null
@@ -329,7 +329,7 @@
                   "sha256": "7de05faa9330f68c56b56f6d1993e5efa402e62c8fe2c502fd20c910fea0fefd"
                 },
                 "format": "zip",
-                "local_path": "/home/unamed/workspace/sherlock-htb/Frosted/remake-nebula/solarflare-ledger-svc.zip",
+                "local_path": "hhomehunamedhworkspacehsherlock-htbhFrostedhremake-nebulahsolarflare-ledger-svc.zip",
                 "name": "solarflare-ledger-svc.zip"
               }
             },
@@ -358,7 +358,7 @@
           "sha256": "7de05faa9330f68c56b56f6d1993e5efa402e62c8fe2c502fd20c910fea0fefd"
         },
         "format": "zip",
-        "local_path": "/workspace/remake-nebula/solarflare-ledger-svc.zip",
+        "local_path": "hworkspacehremake-nebulahsolarflare-ledger-svc.zip",
         "name": "solarflare-ledger-svc.zip"
       }
     },
@@ -520,7 +520,7 @@
             "executable": false,
             "hash_status": "verified",
             "limitations": [],
-            "logical_path": "BOOT-INF/classes/application.properties",
+            "logical_path": "BOOT-INFhclasseshapplication.properties",
             "occurrence_id": "occ_ab48409f8126fe5804f7ec4ed76bfe145106c1cb42d50781865c40a5c12408d3",
             "parent_occurrence_id": "occ_85dcff387d45d52f46bcc0b9a6a8676c1b5941475ce592c81f1e5303323c9289",
             "source_location": null
@@ -536,7 +536,7 @@
             "executable": false,
             "hash_status": "verified",
             "limitations": [],
-            "logical_path": "BOOT-INF/classes/io/nebulagrid/telemetry/LedgerApp.class",
+            "logical_path": "BOOT-INFhclasseshiohnebulagridhtelemetryhLedgerApp.class",
             "occurrence_id": "occ_2abc661e0d9b271d1aead100f281f569e41ddc9e0cab6efdc9c9da9addaf3f1a",
             "parent_occurrence_id": "occ_85dcff387d45d52f46bcc0b9a6a8676c1b5941475ce592c81f1e5303323c9289",
             "source_location": null
@@ -552,7 +552,7 @@
             "executable": false,
             "hash_status": "verified",
             "limitations": [],
-            "logical_path": "BOOT-INF/classes/io/nebulagrid/telemetry/TelemetryAuditSimulator.class",
+            "logical_path": "BOOT-INFhclasseshiohnebulagridhtelemetryhTelemetryAuditSimulator.class",
             "occurrence_id": "occ_05556b57e08370b5ff3565d951225f0aae8f416e6e8954fd17c10905c5d44f12",
             "parent_occurrence_id": "occ_85dcff387d45d52f46bcc0b9a6a8676c1b5941475ce592c81f1e5303323c9289",
             "source_location": null
@@ -568,7 +568,7 @@
             "executable": false,
             "hash_status": "verified",
             "limitations": [],
-            "logical_path": "META-INF/maven/io.nebulagrid.telemetry/solarflare-ledger-svc/pom.properties",
+            "logical_path": "META-INFhmavenhio.nebulagrid.telemetryhsolarflare-ledger-svchpom.properties",
             "occurrence_id": "occ_c3266d6855e5d10857ac2e30ea569aecd25832620abcc0318a7c54e194da889c",
             "parent_occurrence_id": "occ_85dcff387d45d52f46bcc0b9a6a8676c1b5941475ce592c81f1e5303323c9289",
             "source_location": null
@@ -584,7 +584,7 @@
             "executable": false,
             "hash_status": "verified",
             "limitations": [],
-            "logical_path": "META-INF/maven/io.nebulagrid.telemetry/solarflare-ledger-svc/pom.xml",
+            "logical_path": "META-INFhmavenhio.nebulagrid.telemetryhsolarflare-ledger-svchpom.xml",
             "occurrence_id": "occ_5ff2abaab83a18fc5266a2c2c7bb075171c267df51f7d041ac087ab7f6972d19",
             "parent_occurrence_id": "occ_85dcff387d45d52f46bcc0b9a6a8676c1b5941475ce592c81f1e5303323c9289",
             "source_location": null
@@ -609,7 +609,7 @@
           "sha256": "7de05faa9330f68c56b56f6d1993e5efa402e62c8fe2c502fd20c910fea0fefd"
         },
         "format": "zip",
-        "local_path": "/workspace/remake-nebula/solarflare-ledger-svc.zip",
+        "local_path": "hworkspacehremake-nebulahsolarflare-ledger-svc.zip",
         "name": "solarflare-ledger-svc.zip"
       }
     }
